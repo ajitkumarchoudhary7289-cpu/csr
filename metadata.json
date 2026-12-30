@@ -1,0 +1,6 @@
+{
+  "name": "SNAP FX PRO",
+  "description": "Offline pro camera with real-time face filters, HD capture, photo editor, gallery, and on-device 8K AI upscaling. Powered by AJIT TECHNOLOGIES.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

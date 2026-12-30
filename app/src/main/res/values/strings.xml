@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">SNAP FX PRO</string>
+    <string name="brand_subtitle">Powered by AJIT TECHNOLOGIES</string>
+    <string name="brand_tagline">Offline Pro Camera • Live Face FX</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_body">SNAP FX PRO uses only your camera to capture photos and render live face filters on-device. No internet, no microphone, no cloud uploads.</string>
+    <string name="camera_permission_grant">Enable Camera</string>
+    <string name="camera_permission_settings">Open App Settings</string>
+    <string name="camera_permission_denied_permanently">Camera permission is disabled in system settings. Enable it to use live camera capture.</string>
+    <string name="privacy_badge">Camera Only • 100% Offline</string>
+
+    <!-- Camera controls -->
+    <string name="cd_shutter_button">Capture photo</string>
+    <string name="cd_switch_camera">Switch front or rear camera</string>
+    <string name="cd_flash_mode">Toggle flash mode</string>
+    <string name="cd_gallery_preview">Open gallery</string>
+    <string name="cd_camera_settings">Open camera settings</string>
+    <string name="cd_upscaler_shortcut">Open 8K AI Upscaler</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_filter_intensity">Filter intensity</string>
+    <string name="cd_reset_zoom">Reset zoom</string>
+    <string name="cd_toggle_filters">Toggle filter panel</string>
+    <string name="cd_exposure_control">Adjust exposure</string>
+    <string name="cd_white_balance">White balance mode</string>
+    <string name="photo_saved">Saved to gallery</string>
+    <string name="photo_saved_with_original">Saved filtered photo + original</string>
+    <string name="capture_failed">Could not capture photo</string>
+    <string name="no_camera_available">No camera hardware detected on this device</string>
+    <string name="camera_initializing">Starting camera…</string>
+    <string name="face_detected_single">1 face tracked</string>
+    <string name="faces_detected_plural">%1$d faces tracked</string>
+    <string name="no_face_hint">Point at a face for AR effects</string>
+
+    <!-- Filter categories -->
+    <string name="filter_cat_all">All</string>
+    <string name="filter_cat_funny">Funny</string>
+    <string name="filter_cat_animal">Animal</string>
+    <string name="filter_cat_creative">Creative</string>
+    <string name="filter_cat_beauty">Beauty</string>
+    <string name="filter_cat_mood">Mood</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">SNAP FX Gallery</string>
+    <string name="gallery_empty_title">No captures yet</string>
+    <string name="gallery_empty_body">Snap your first photo with live face filters to see it here.</string>
+    <string name="gallery_pick_photo">Import Photo</string>
+    <string name="gallery_open_camera">Open Camera</string>
+    <string name="gallery_delete_title">Delete photo?</string>
+    <string name="gallery_delete_body">This permanently removes the photo from your device gallery.</string>
+    <string name="gallery_delete_confirm">Delete</string>
+    <string name="gallery_cancel">Cancel</string>
+    <string name="gallery_share">Share</string>
+    <string name="gallery_edit">Edit</string>
+    <string name="gallery_upscale">8K AI</string>
+    <string name="gallery_info">Details</string>
+    <string name="gallery_deleted">Photo deleted</string>
+    <string name="gallery_delete_failed">Could not delete photo</string>
+    <string name="gallery_photo_count">%1$d photos</string>
+    <string name="photo_details_title">Photo Details</string>
+    <string name="label_native_capture">Native Camera Capture</string>
+    <string name="label_ai_upscaled">AI-Upscaled Image (Not Native 8K)</string>
+    <string name="label_edited_copy">Edited Copy</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Photo Editor</string>
+    <string name="editor_save">Save Copy</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_reset">Reset</string>
+    <string name="editor_tab_adjust">Adjust</string>
+    <string name="editor_tab_stickers">Stickers</string>
+    <string name="editor_tab_filters">Filters</string>
+    <string name="editor_tab_crop">Crop</string>
+    <string name="editor_tab_rotate">Rotate</string>
+    <string name="editor_brightness">Brightness</string>
+    <string name="editor_contrast">Contrast</string>
+    <string name="editor_saturation">Saturation</string>
+    <string name="editor_sharpness">Sharpness</string>
+    <string name="editor_rotate_left">Rotate -90°</string>
+    <string name="editor_rotate_right">Rotate +90°</string>
+    <string name="editor_flip_h">Flip H</string>
+    <string name="editor_flip_v">Flip V</string>
+    <string name="editor_compare_original">Compare original</string>
+    <string name="editor_reset_sliders">Reset Sliders</string>
+    <string name="editor_empty_title">Select a Photo to Edit</string>
+    <string name="editor_empty_body">Adjust brightness, contrast, saturation, and add sticker overlays completely offline.</string>
+    <string name="editor_pick_photo">Choose Photo</string>
+    <string name="editor_sticker_hint">Tap a sticker to add. Drag, pinch, or rotate on the photo.</string>
+    <string name="editor_sticker_delete">Remove sticker</string>
+    <string name="editor_sticker_duplicate">Duplicate sticker</string>
+    <string name="editor_saved_toast">Edited copy saved (original preserved)</string>
+    <string name="editor_save_failed">Failed to save edited photo</string>
+
+    <!-- 8K AI Upscaler -->
+    <string name="upscaler_title">8K AI UPSCALER</string>
+    <string name="upscaler_subtitle">On-device tiled super-resolution</string>
+    <string name="upscaler_disclaimer">AI-upscaled output enhances resolution via tiled bicubic super-resolution, bilateral denoising, and face-aware sharpening. It is not a native 8K camera sensor capture.</string>
+    <string name="upscaler_select_photo">Select Photo</string>
+    <string name="upscaler_start">Enhance to %1$s</string>
+    <string name="upscaler_cancel">Cancel</string>
+    <string name="upscaler_save">Save Enhanced</string>
+    <string name="upscaler_saved_toast">Enhanced photo saved separately</string>
+    <string name="upscaler_mode_8k">8K UHD (7680px)</string>
+    <string name="upscaler_mode_4k">4K UHD (3840px)</string>
+    <string name="upscaler_denoise">Noise Reduction</string>
+    <string name="upscaler_sharpen">Detail Sharpening</string>
+    <string name="upscaler_face_preserve">Face Detail Preservation</string>
+    <string name="upscaler_before">BEFORE</string>
+    <string name="upscaler_after">AFTER</string>
+    <string name="upscaler_pick_hint">Pick any SNAP FX PRO photo or import from your device gallery using Android Photo Picker.</string>
+    <string name="upscaler_memory_fallback">Device memory limited: safely scaled to %1$dx%2$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Camera Settings</string>
+    <string name="settings_section_capture">Capture &amp; Quality</string>
+    <string name="settings_section_composition">Composition &amp; Effects</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_privacy">Privacy &amp; About</string>
+    <string name="settings_photo_quality">Photo Quality</string>
+    <string name="settings_resolution">Capture Resolution</string>
+    <string name="settings_flash_pref">Default Flash Mode</string>
+    <string name="settings_grid_lines">Composition Grid</string>
+    <string name="settings_mirror_front">Mirror Front Camera</string>
+    <string name="settings_shutter_sound">Shutter Sound</string>
+    <string name="settings_save_original">Save Original Photo</string>
+    <string name="settings_filter_intensity">Default Filter Intensity</string>
+    <string name="settings_dark_mode">Dark Appearance</string>
+    <string name="settings_privacy_summary">SNAP FX PRO requests ONLY the Camera permission. Zero internet access, zero accounts, zero analytics, and zero cloud uploads. All processing stays on your device.</string>
+    <string name="settings_version">Version 1.0.0 • Offline Build</string>
+    <string name="settings_native_8k_note">Native resolution is limited by your device sensor. Use the 8K AI Upscaler for tiled on-device enlargement.</string>
+</resources>
